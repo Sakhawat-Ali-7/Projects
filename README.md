@@ -11,6 +11,22 @@ I built this as my first semester Programming Fundamentals project to practice C
 - Apply a discount, then calculate tax on the discounted amount.
 - View a daily sales report or list products with **5 or fewer units** left.
 
+## Screenshots
+
+![Main menu with eight inventory and billing options](screenshots/main-menu.webp)
+
+### From stock to sale
+
+The shop starts with 10 units of Milk at Rs. 200 each. Selling 4 units with no discount or tax gives a bill of **Rs. 800**. The daily report records the same amount.
+
+| 1. Add product | 2. View stock |
+| --- | --- |
+| ![Adding Milk at Rs. 200 per unit with 10 units in stock](screenshots/add-product.webp) | ![Inventory showing Milk under product ID 1001](screenshots/view-products.webp) |
+
+| 3. Confirm the bill | 4. Check daily sales |
+| --- | --- |
+| ![Bill 1 showing four units of Milk at Rs. 200 each, totaling Rs. 800](screenshots/customer-bill.webp) | ![Daily report for 2026-12-26 showing one bill and Rs. 800 in net sales](screenshots/daily-sales.webp) |
+
 ## Build and run
 
 Open the folder containing [code.cpp](code.cpp) in a terminal. The commands below use `g++` with C++11 support.
